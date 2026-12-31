@@ -4,6 +4,8 @@ Ein Rallye-Spiel für Windows: Schotter, Schlamm, Sand und Schnee, acht Rennen a
 
 **Herunterladen:** [Rally.zip](https://github.com/sertywin/rally/releases/latest/download/Rally.zip)
 
+**Für Linux:** [Rally-Linux.tar.gz](https://github.com/sertywin/rally/releases/latest/download/Rally-Linux.tar.gz) (neu, noch nicht auf einem echten Linux-PC ausprobiert). Entpacken und „Rally.x86_64“ starten.
+
 1. ZIP entpacken (Rechtsklick, „Alle extrahieren“)
 2. „Rally.exe“ starten, keine Installation nötig. Lass alles im Ordner zusammen.
 
